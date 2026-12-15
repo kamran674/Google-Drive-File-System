@@ -1,4 +1,4 @@
-# 📁-Google-Drive-File-System-C-Console-Application
+# 📁Google-Drive-File-System (C++ Console-Application)
 A C++ console-based simulation of Google Drive with user login, file/folder management, version control, sharing, recycle bin, and notifications. Built without STL using custom data structures like trees, hash tables, stacks, queues, and linked lists.
 This is a C++ console-based project that simulates the core functionality of Google Drive using fundamental data structures. Built as a university lab project (BCS-4B, Data Structures), this file system allows user authentication, file management, directory hierarchy, file sharing, version control, and notification handling — all without using the Standard Template Library (STL). The goal was to implement the logic and data storage manually using core structures like hash tables, stacks, queues, and linked lists.
 
